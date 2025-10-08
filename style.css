@@ -1,0 +1,974 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Jacquarda+Bastarda+9&family=Pacifico&family=Sofadi+One&display=swap");
+* {
+  margin: 0;
+  padding: 0%;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+header nav {
+  display: flex;
+  position: fixed;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background: linear-gradient(to bottom, #232324b3, transparent);
+  animation: fadedown linear;
+  z-index: index 999 !important;
+  animation-timeline: view();
+}
+@keyframes fadedown {
+  form {
+    transform: translateY(-32px) scale(0.9);
+  }
+  to {
+    transform: translateY(0px) scale(1);
+  }
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.logoimg {
+  width: 4.5em;
+  border-radius: 3em;
+}
+.logo h4 {
+  font-size: xx-large;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  font-family: "Pacifico", cursive;
+  cursor: pointer;
+  color: transparent;
+  background: linear-gradient(15deg, #ec4646 40%, #51c2d5 60%);
+  -webkit-background-clip: text;
+}
+header nav ul {
+  display: flex;
+  list-style: none;
+  width: 50%;
+  justify-content: space-evenly;
+}
+nav ul li {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: x-large;
+  font-weight: 700;
+  cursor: pointer;
+  color: #ec4646;
+  letter-spacing: 0.08em;
+  padding-bottom: 5px;
+  transition: color 0.5s ease-in;
+}
+nav ul li:hover {
+  /* color: rgba(120, 120, 252, 0.773); */
+  color: lightskyblue;
+  /* border-bottom: 5px solid white;
+  background: linear-gradient(to top, rgb(234, 95, 95), transparent); */
+}
+nav ul li:nth-child(6) {
+  color: rgb(135, 206, 235);
+  font-size: 25px;
+  font-weight: 900;
+}
+nav ul li:nth-child(6):hover {
+  color: #ec4646;
+}
+nav ul li:nth-child(7) {
+  color: rgb(135, 206, 235);
+}
+nav ul li:nth-child(7):hover {
+  color: #ec4646;
+}
+/* video */
+.video {
+  display: flex;
+  width: 98vw;
+  height: 95vh;
+  object-fit: cover;
+}
+.mp4 {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  z-index: -1;
+  /* box-shadow: 10px 10px 35px rgb(255, 255, 255) inset; */
+}
+.maintxt {
+  display: grid;
+  position: absolute;
+  width: 100%;
+  top: 65%;
+  font-size: large;
+  text-align: center;
+  color: white;
+  justify-content: center;
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  transform: translateY(-50px) scale(1);
+  /* animation: parallax both;
+  animation-timeline: view(70%, 20%); */
+}
+.symb {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  width: 100%;
+  height: fit-content;
+  scroll-behavior: smooth;
+  align-items: center;
+  margin-top: -5.3em;
+  animation: parallax both;
+  animation-timeline: view(70%, 20%);
+}
+.symb button {
+  width: fit-content;
+  align-items: center;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: x-large;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.15em;
+  padding: 0.5em 1em;
+  cursor: pointer;
+  background-color: #fefdfe;
+  /* box-shadow: 3px 3px 3px gray; */
+  color: rgb(7, 7, 7);
+  position: relative;
+  z-index: 1;
+  /* filter: grayscale(100%); */
+}
+.symb button:hover {
+  /* color:  rgb(135, 206, 235); */
+  color: rgb(7, 7, 7);
+}
+.symb button::before {
+  content: "";
+  /* background-color: rgb(255, 0, 0); */
+  background-color: #ec4646;
+  border-radius: 0.15em;
+  /* background-color: #070707; */
+  /* border: 5px solid #080808; */
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  transform-origin: top;
+  transform: scalex(0);
+  position: absolute;
+}
+.symb button:hover::before {
+  transform: scalex(1);
+  transition: all 0.9s linear;
+  z-index: -1;
+}
+
+/*  */
+
+.symb .godown {
+  font-size: 2em;
+  color: white;
+  cursor: pointer;
+  animation: downar 1.5s linear infinite;
+}
+@keyframes downar {
+  0% {
+    transition: all ease-in-out;
+    transform: translateY(0px);
+  }
+  50% {
+    transition: all ease-in-out;
+    transform: translateY(10px);
+    box-shadow: 0px 5px 0px #bbf1fa;
+  }
+  100% {
+    transition: all ease-in-out;
+    transform: translateY(0px);
+  }
+}
+@keyframes parallax {
+  0% {
+    transition: transform;
+    transform: translateY(15px) scale(0.3);
+  }
+  100% {
+    transition: transform;
+    transform: translateY(-50px) scale(1);
+    transition: all ease;
+  }
+}
+/* .courses div{
+  width: 100%;
+  height: 25em;
+  margin-bottom: 10px;
+}
+.courses{
+  display: flex;
+  columns: 15em;
+  align-items: center;
+  justify-content: space-around;
+} */
+.courses {
+  padding: 50px;
+  box-shadow: 20px 0px 80px 100px rgb(16, 16, 16) !important;
+  /* box-shadow: 20px 0px 80px 100px rgb(26, 26, 31) !important; */
+}
+.cont {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2em;
+  padding-top: 10em;
+}
+.yogabox {
+  background: rgb(52, 52, 52);
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: rgb(227, 222, 222);
+  padding: 0.5em;
+  border: 0.5px solid rgb(171, 146, 2);
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.5s ease-in-out;
+}
+.yogabox:hover {
+  background: rgb(31, 30, 30);
+  transform: scale(1.1);
+}
+/* .yogabox img{
+  display: flex;
+  position: relative;
+  z-index: -25;
+} */
+.yogabox h5 {
+  display: block;
+  text-align: center;
+  /* align-items: center; */
+  width: 100%;
+  color: aqua;
+  font-size: x-large;
+}
+.yogabox p {
+  /* margin-top: 25px; */
+  text-align: center;
+  font-size: large;
+}
+/* .yogabox span {
+  display: block;
+  text-align: end;
+  color: aqua;
+  font-size: x-large;
+  margin-bottom: -0.5em;
+  padding: 0.3em;
+  transition: all 0.5s ease-in-out;
+  text-decoration: none;
+} */
+.yogabox span a {
+  display: block;
+  text-align: end;
+  color: aqua;
+  font-size: x-large;
+  margin-bottom: -0.2em;
+  /* padding: 0.3em; */
+  margin-top: 0.5em;
+  transition: all 0.5s ease-in-out;
+  text-decoration: none;
+  transform: translatex(-5px);
+}
+.yogabox span a:hover {
+  color: rgb(242, 219, 91);
+
+  transform: translatex(5px);
+}
+.karatebox {
+  background: rgb(52, 52, 52);
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: rgb(227, 222, 222);
+  padding: 0.5em;
+  border: 0.5px solid rgb(171, 146, 2);
+  border-radius: 5px;
+  transition: transform 0.5s ease-in-out;
+}
+.karatebox:hover {
+  background: rgb(31, 30, 30);
+  transform: scale(1.1);
+}
+/* .yogabox img{
+  display: flex;
+  position: relative;
+  z-index: -25;
+} */
+.karatebox h5 {
+  display: block;
+  text-align: center;
+  /* align-items: center; */
+  width: 100%;
+  color: aqua;
+  font-size: x-large;
+}
+.karatebox p {
+  /* margin-top: 25px; */
+  text-align: center;
+  font-size: large;
+}
+/* .karatebox span {
+  display: block;
+  text-align: end;
+  color: aqua;
+  font-size: x-large;
+  margin-bottom: -0.5em;
+  padding: 0.3em;
+  transition: all 0.5s ease-in-out;
+} */
+.karatebox span a {
+  display: block;
+  text-align: end;
+  color: aqua;
+  font-size: x-large;
+  margin-bottom: -0.5em;
+  padding: 0.3em;
+  transition: all 0.5s ease-in-out;
+}
+.karatebox span a:hover {
+  color: rgb(242, 219, 91);
+  transform: translatex(10px);
+}
+.beauticianbox {
+  background: rgb(52, 52, 52);
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: rgb(227, 222, 222);
+  padding: 0.5em;
+  border: 0.5px solid rgb(171, 146, 2);
+  border-radius: 5px;
+  transition: transform 0.5s ease-in-out;
+}
+.beauticianbox:hover {
+  background: rgb(31, 30, 30);
+  transform: scale(1.1);
+}
+
+/* .yogabox img{
+  display: flex;
+  position: relative;
+  z-index: -25;
+} */
+.beauticianbox h5 {
+  display: block;
+  text-align: center;
+  /* align-items: center; */
+  width: 100%;
+  color: aqua;
+  font-size: x-large;
+}
+.beauticianbox p {
+  /* margin-top: 25px; */
+  text-align: center;
+  font-size: large;
+}
+/* .beauticianbox span {
+  display: block;
+  text-align: end;
+  color: aqua;
+  font-size: x-large;
+  margin-bottom: -0.5em;
+  padding: 0.3em;
+  transition: all 0.5s ease-in-out;
+} */
+.beauticianbox span a {
+  display: block;
+  text-align: end;
+  color: aqua;
+  font-size: x-large;
+  margin-bottom: -0.5em;
+  padding: 0.3em;
+  transition: all 0.5s ease-in-out;
+}
+.beauticianbox span a:hover {
+  color: rgb(242, 219, 91);
+  transform: translatex(10px);
+}
+.fitnessbox {
+  background: rgb(52, 52, 52);
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: rgb(227, 222, 222);
+  padding: 0.5em;
+  border: 0.5px solid rgb(171, 146, 2);
+  border-radius: 5px;
+  transition: transform 0.5s ease-in-out;
+}
+.fitnessbox:hover {
+  background: rgb(31, 30, 30);
+  transform: scale(1.1);
+}
+/* .yogabox img{
+  display: flex;
+  position: relative;
+  z-index: -25;
+} */
+.fitnessbox h5 {
+  display: block;
+  text-align: center;
+  /* align-items: center; */
+  width: 100%;
+  color: aqua;
+  font-size: x-large;
+}
+.fitnessbox p {
+  /* margin-top: 25px; */
+  text-align: center;
+  font-size: large;
+}
+/* .fitnessbox span {
+  display: block;
+  text-align: end;
+  color: aqua;
+  font-size: x-large;
+  margin-bottom: -0.5em;
+  padding: 0.3em;
+  transition: all 0.5s ease-in-out;
+} */
+.fitnessbox span a {
+  display: block;
+  text-align: end;
+  color: aqua;
+  font-size: x-large;
+  margin-bottom: -0.5em;
+  padding: 0.3em;
+  transition: all 0.5s ease-in-out;
+}
+.fitnessbox span a:hover {
+  color: rgb(242, 219, 91);
+  transform: translatex(10px);
+}
+.internshipbox {
+  background: rgb(52, 52, 52);
+  /* rgb(52, 52, 52) */
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: rgb(227, 222, 222);
+  padding: 0.5em;
+  border: 0.5px solid rgb(171, 146, 2);
+  border-radius: 5px;
+  transition: transform 0.5s ease-in-out;
+}
+.internshipbox:hover {
+  background: rgb(31, 30, 30);
+  transform: scale(1.1);
+}
+
+/* .yogabox img{
+  display: flex;
+  position: relative;
+  z-index: -25;
+} */
+.internshipbox h5 {
+  display: block;
+  text-align: center;
+  /* align-items: center; */
+  width: 100%;
+  color: aqua;
+  font-size: x-large;
+}
+.internshipbox p {
+  /* margin-top: 25px; */
+  text-align: center;
+  font-size: large;
+}
+.internshipbox span a {
+  display: block;
+  text-align: end;
+  color: aqua;
+  font-size: x-large;
+  margin-bottom: -0.5em;
+  padding: 0.3em;
+  transition: all 0.5s ease-in-out;
+}
+.internshipbox span a:hover {
+  color: rgb(242, 219, 91);
+  transform: translatex(10px);
+}
+
+/* ////efctcont//// */
+.efctcont {
+  width: 100%;
+  min-height: fit-content;
+  display: inline-block;
+  position: relative;
+  margin-top: 5em;
+  text-align: center;
+  justify-content: center;
+}
+.efsbhead {
+  display: flex;
+  font-size: xx-large;
+  color: #ec4646;
+  display: inline-block;
+  text-align: center;
+  justify-content: center;
+}
+.efsbhead h1 {
+  margin-top: -5em;
+  font-family: "Archivo Black", sans-serif;
+  animation: imgs linear;
+  animation-timeline: view(85% 0%);
+}
+@keyframes txttop {
+  form {
+    transform: scale(0.3px);
+  }
+  to {
+    transform: scale(1px);
+  }
+}
+.efsbimgs {
+  display: inline-block;
+  position: static;
+}
+.efctcont img {
+  width: 15em !important;
+  border-radius: 15px;
+  opacity: 1;
+  /* z-index: 1; */
+  display: inline;
+}
+.efimgs1 {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  margin-top: 10em;
+  animation: imgs linear;
+  animation-timeline: view(80% 0%);
+}
+.efimgs2 {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 10em;
+  animation: imgs linear;
+  animation-timeline: view(80% 1%);
+}
+.efimgs3 {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 10em;
+  animation: imgs linear;
+  animation-timeline: view(80% 0%);
+}
+.efimgs4 {
+  position: relative;
+  right: 0;
+  bottom: 0;
+  margin-top: 10em;
+  margin-left: 25px;
+  width: 10em;
+  animation: imgs linear;
+  animation-timeline: view(80% 0%);
+}
+.efimgs5 {
+  position: absolute;
+  right: 0;
+  left: 0;
+  margin-left: 3.5em;
+  width: 10em;
+  animation: imgs linear;
+  animation-timeline: view(80% 0%);
+}
+@keyframes imgs {
+  0% {
+    transform: scale(0.3);
+    opacity: 0.3;
+  }
+  /* 50% {
+    transform: scale(1);
+    opacity: 1;
+  } */
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+/*  */
+/*  */
+.yogasection {
+  margin-top: 5em;
+  width: 100%;
+  padding: 1em;
+  background: linear-gradient(
+    125deg,
+    rgb(81, 194, 213, 0.3),
+    rgb(81, 194, 213, 0.3)
+  );
+  border-radius: 2em;
+  backdrop-filter: blur(30px);
+  box-shadow: 0px 0px 20px rgba(230, 229, 229, 0.35);
+  z-index: -5;
+}
+.yogasection .htxt {
+  margin: 0;
+  padding: 0;
+  color: #ec4646;
+  display: inline-block;
+  align-items: center;
+  /* justify-content: center; */
+  text-align: center;
+  justify-content: space-between;
+  margin-left: 4.5em;
+  transform: translateY(-2em);
+  font-size: 5em;
+  padding: 0.5em;
+  text-transform: capitalize;
+  font-family: "Bebas Neue", sans-serif;
+  animation: ourcc linear;
+  animation-timeline: view();
+}
+@keyframes ourcc {
+  form {
+    transform: scale(0.3);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+.yogasection a {
+  text-decoration: none;
+  /* border-bottom: #51c2d5 2em solid; */
+}
+.ysec {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.ysec span {
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+}
+.ysec span h3 {
+  font-size: 5em;
+  font-family: "Bebas Neue", sans-serif;
+  /* background-color: #ec4646; */
+  width: fit-content;
+  overflow: hidden;
+  padding: 0%;
+  margin: 0%;
+}
+.ysec span a {
+  text-decoration: none !important;
+  color: #ec4646;
+  position: relative;
+  margin: 0%;
+  padding: 0%;
+  width: fit-content;
+}
+.ysec p {
+  display: flex;
+  font-size: larger;
+  font-weight: 300;
+  text-align: justify;
+  color: white;
+  word-spacing: 1px;
+  margin-right: 0.5em;
+  align-items: center;
+}
+.ysecimg {
+  display: flex;
+  /* width: 30em ;
+  height: 37em; */
+  scrollbar-width: none;
+  aspect-ratio: auto 750/900;
+  overflow-y: hidden !important;
+  object-fit: cover;
+}
+.ysi {
+  height: 100%;
+  width: 100%;
+  scrollbar-width: none;
+  background-size: cover;
+  background-position: center;
+  height: 120%;
+  top: -50%;
+  object-position: center;
+  vertical-align: center;
+  /* animation: imgtrans;
+  animation-timeline: view(); */
+  transform: translateY(5em);
+  animation: ourcc linear;
+  animation-timeline: view();
+}
+@keyframes imgtrans {
+  form {
+    transform: translate(0%, -5%) translate3d(0px, 0px, 0px);
+  }
+  to {
+    transform: translate(0%, 0%) translate3d(0px, 0px, 0px);
+  }
+}
+.knmr {
+  display: flex;
+  transform: translateX(100px) translateY(50px);
+  gap: 0.5em;
+  transition: transform 0.5s ease-in-out;
+  cursor: pointer;
+}
+.knmr span {
+  display: inline;
+  font-size: 35px;
+  color: #ec4646;
+  /* padding: 7px 10px 7px 10px; */
+  /* border: 2.5px solid #ec4646; */
+  width: fit-content;
+  border-radius: 50%;
+  transition: transform 0.5s ease-in-out;
+  transform: translateX(-0.5em);
+  margin-bottom: -3px;
+  z-index: 1;
+}
+.diams {
+  display: grid;
+  width: 100%;
+  font-size: x-large;
+  align-items: center;
+  /* transform: translateX(100px) translateY(50px); */
+  justify-content: center;
+  background: rgba(13, 61, 69, 0.95);
+  padding: 0 0.5em !important;
+  border-radius: 1.5em;
+  z-index: 5;
+  /* background: linear-gradient(125deg,  rgba(81, 193, 213, 0), rgba(81, 193, 213, 0)); */
+  /* backdrop-filter: blur(30px); */
+}
+.rtar {
+  display: grid;
+  width: 100%;
+  font-size: xx-large;
+  align-items: center;
+  transform: translateX(100px) translateY(50px);
+  justify-content: center;
+}
+hr {
+  display: flex;
+  height: 2px;
+  position: absolute;
+  width: 97.5%;
+  /* justify-content: center; */
+  align-items: center;
+  color: #ec4646;
+  background: linear-gradient(to right, #ec4646, #51c2d5);
+  border: none;
+}
+
+/* karate section */
+.karatesec {
+  display: flex;
+  margin-top: 3.5em;
+  width: 100%;
+  /* background-color: #ec4646; */
+  justify-content: space-between;
+}
+.karateimg {
+  display: flex;
+  aspect-ratio: auto 750/900;
+  width: 36em;
+  overflow: hidden;
+  object-fit: cover;
+  object-position: center;
+}
+.karimg {
+  /* aspect-ratio: auto 750/900;
+  width: 100%;
+  height: 120%;
+  overflow-clip-margin: content-box;
+  display: block;
+  vertical-align: middle; */
+  height: 100%;
+  width: 100%;
+  scrollbar-width: none;
+  background-size: cover;
+  background-position: center;
+  height: 120%;
+  top: -50%;
+  object-position: center;
+  vertical-align: center;
+}
+.karatetxt {
+  display: flex;
+  flex-direction: column;
+  width: 53.5%;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.karatetxt span h3 {
+  display: flex;
+  margin-left: -3.5em;
+}
+.karatetxt span a {
+  display: flex;
+  font-size: 5em;
+  font-family: "Bebas Neue", sans-serif;
+  color: #ec4646;
+}
+
+.karatetxt p {
+  display: flex;
+  font-size: larger;
+  font-weight: 300;
+  text-align: justify;
+  color: white;
+  word-spacing: 1px;
+  margin-right: 0.5em;
+  align-items: center;
+}
+.knmrkarate {
+  display: flex;
+  position: relative;
+  transform: translateX(-15em);
+  padding: 1.5em;
+}
+.diamskar {
+  font-size: 25px;
+  color: #ec4646;
+  background: rgba(13, 61, 69, 0.95);
+  padding: 5px;
+  border-radius: 5em;
+  z-index: 3;
+}
+.knmrkarate span {
+  display: inline;
+  font-size: 35px;
+  color: #ec4646;
+  /* padding: 7px 10px 7px 10px; */
+  /* border: 2.5px solid #ec4646; */
+  width: fit-content;
+  border-radius: 50%;
+  transition: transform 0.5s ease-in-out;
+  transform: translateX(-0.3em);
+  margin-bottom: -3px;
+  z-index: 1;
+}
+/* footer */
+
+footer {
+  padding: 2.5em;
+  background-color: #4f4040;
+  display: flex;
+  justify-content: space-evenly;
+  overflow: hidden;
+}
+.ftrlgo a {
+  display: flex;
+  width: 10em;
+  text-decoration: none;
+  gap: 0.5em;
+}
+.ftrlgo h3 {
+  font-size: 25px;
+  text-transform: capitalize;
+  font-family: "Pacifico", cursive;
+  letter-spacing: 0.05em;
+  color: transparent;
+  text-shadow: 5px 5px 15px;
+  background: linear-gradient(15deg, #ec4646 40%, #51c2d5 60%);
+  -webkit-background-clip: text;
+}
+.fcurss a {
+  display: flex;
+  font-size: x-large;
+  text-decoration: none;
+  list-style: none;
+  color: white;
+}
+.fcurss a:nth-child(1) {
+  grid-area: yoga;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+.fcurss a:nth-child(2) {
+  grid-area: fitness;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+.fcurss a:nth-child(3) {
+  grid-area: beautician;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+.fcurss a:nth-child(4) {
+  grid-area: karate;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+.fcurss a:nth-child(5) {
+  grid-area: intern;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+/*  */
+.fcurss {
+  width: fit-content;
+  gap: 25px;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  grid-template-columns: repeat(3, auto);
+  grid-template-rows: repeat(3, 2em);
+  grid-template-areas:
+    "yoga      .       beautician"
+    "fitness      .       karate"
+    ".      intern       .";
+  grid-auto-flow: column;
+}
+/*  */
+.socialmedia {
+  display: flex;
+  gap: 2em;
+  z-index: 5;
+}
+.socialmedia a {
+  display: flex;
+  text-decoration: none;
+  list-style: none;
+  color: rgb(248, 247, 247);
+  font-size: x-large;
+  justify-content: end;
+  align-items: flex-end;
+}
+.socialmedia li {
+  padding: 0.2em 0.3em;
+  border-radius: 5em;
+}
+.medal {
+  display: flex;
+  position: absolute;
+  right: 0;
+  font-size: 10em;
+  margin-top: -38px;
+  margin-right: 1em;
+  color: rgb(236, 70, 70, 0.5);
+  z-index: 1;
+}
